@@ -6,6 +6,9 @@ mathjax: true
 parent: Computability
 ---
 
+* [BluePeter File](https://uob-coms20007.github.io/assets/samSlides/20-RiceBP.pdf)
+* [Live File](https://uob-coms20007.github.io/assets/samSlides/20-RiceLive.pdf)
+
 # Rice's theorem
 
 We will now prove another fundamental result of computability theory, which

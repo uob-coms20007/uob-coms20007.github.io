@@ -6,6 +6,9 @@ mathjax: true
 parent: Computability
 ---
 
+* [BluePeter File](https://uob-coms20007.github.io/assets/samSlides/19-ReductionsBP.pdf)
+* [Live File](https://uob-coms20007.github.io/assets/samSlides/19-ReductionsLive.pdf)
+
 # Reductions
 
 Establishing that the [Halting
