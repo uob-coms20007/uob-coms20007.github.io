@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Course Materials
+mathjax: true
 nav_order: 2
 ---
 
