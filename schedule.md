@@ -136,13 +136,15 @@ Each week there will be exactly one problem sheet.  This is a 20cp unit, so you 
 The following are practice papers based on previous year's exams.
 Note that in 2024 the exam was three hours, not the two hours that it will be this year.  Note that the course material has changed slightly over the years.  For example, last year the semantics part studied _strongest postcondition_ rather than _weakest precondition_; consequently you will not be equipped to solve Q2(c) part ii of the 2025 Winter Paper. 
 
-__Note!__ Since last year there are a few changes in the semantics section that is useful to be aware of:
+__Note!__
 
-  - The syntax of While has changed to use curly braces, i.e. from "if e then S1 else S2" to "if e { S1 } else { S2 }" and likewise "while e do S" is replaced by "while e { S } ". 
+Since last year there are a few changes in the semantics section that is useful to be aware of:
+
+  - The syntax of While has changed to use curly braces, i.e. from $$\mathsf{if}\ e\ \mathsf{then}\ S_1\ \mathsf{else}\ S_2$$ to $$\mathsf{if}\ e \{ S_1 \}\ \mathsf{else}\ \{ S_2 \}$$ and likewise $$\mathsf{while}\ e\ \mathsf{do}\ S$$ is replaced by $$\mathsf{while}\ e\ \{ S \}$$. 
 
   - We now use weakest pre-condition (WP) as opposed to the dual concept of the strongest post-condition (SPC) in previous years. To make sense of previous papers based on this:
-    - For the 2024 practice paper 2c, the invariant "I := n = a + bq" is proven via the weakest precondition "WP(S, I) = n = (a - b) + b(q + 1)" which then follows from "I && b <= a".
-    - For the 2025 winter paper 2c, instead of calculating the strongest post-condition, you can instead consider calculating the weakest pre-condition for the post-condition "false" (i.e. invert the question and answer).
+    - For the 2024 practice paper 2c, the invariant $$I := n = a + bq$$ is proven via the weakest precondition $$\mathsf{WP}(S, I) = n = (a - b) + b(q + 1)$$ which then follows from $$I \andop b <= a$$.
+    - For the 2025 winter paper 2c, instead of calculating the strongest post-condition, you can instead consider calculating the weakest pre-condition for the post-condition $$\mathsf{false}$$ (i.e. invert the question and answer).
 
   - The final change is that we won't have the inference rules for Hoare triples in this year's appendix (only the definition of the triple). However, remember you can bring in a sheet of notes....
 
