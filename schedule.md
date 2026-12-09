@@ -1,8 +1,8 @@
 ---
-layout: default
+layout: math
 title: Course Materials
-mathjax: true
 nav_order: 2
+mathjax: true
 ---
 
 {% assign lecture_one_day = "Monday" %}
